@@ -14,7 +14,7 @@ The `quarto-live` extension focuses on providing:
 To use the `quarto-live` extension in your own documents, run the following command in a terminal with a Quarto project as the working directory:
 
 ```
-quarto add r-wasm/quarto-live
+quarto add has2k1/quarto-live@bleeding-edge
 ```
 
 Once installed, the extension can be used with Quarto documents within this project.
